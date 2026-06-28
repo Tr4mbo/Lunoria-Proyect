@@ -1,0 +1,24 @@
+{
+  "name": "lunoria-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dashboard administrativo para Lunoria, pensado como PWA privada para iPad en Safari y conectado a Supabase con Auth, RLS y PostgREST.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "audit": "npm audit"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "2.108.2",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.0.3",
+    "vite": "8.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lunoria">
+  <rect width="512" height="512" rx="96" fill="#101828"/>
+  <circle cx="256" cy="256" r="156" fill="#f4c56a"/>
+  <path d="M166 277c0-70 50-124 117-124 49 0 88 31 88 73 0 35-28 61-67 61h-38c-22 0-38 15-38 35 0 24 20 42 52 42 36 0 68-17 90-42" fill="none" stroke="#101828" stroke-width="38" stroke-linecap="round"/>
+  <path d="M191 365c-32-26-51-66-51-109 0-78 63-141 141-141" fill="none" stroke="#fff7e6" stroke-width="24" stroke-linecap="round"/>
+</svg>
+
